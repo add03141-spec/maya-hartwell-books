@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://add03141-spec.github.io/maya-hartwell-books/sitemap.xml
