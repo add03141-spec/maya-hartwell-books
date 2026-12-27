@@ -8,7 +8,7 @@ Read this file fully before editing.
 
 - Zero-build static only: HTML5/CSS3/vanilla JS, relative paths. No frameworks, no build step.
 - No `<img>` tags and no external product/book-cover images. Book covers are CSS
-  (`.book-cover`, `.cover-green`, `.cover-navy` in `css/style.css`); icons are inline SVG.
+  (`.book-cover`, `.cover-green`, `.cover-navy`, `.cover-burgundy` in `css/style.css`); icons are inline SVG.
 - No hard-coded dollar amounts anywhere. Price tiers only: `$ Budget`, `$$ Mid-Range`,
   `$$$ Premium`.
 - Every Amazon link: `https://www.amazon.com/dp/<ASIN>?tag=01zheming20-20` with
@@ -18,8 +18,8 @@ Read this file fully before editing.
 - Health claims stay conservative ("may help support…"); no cure/fat-loss guarantees.
 - Contact email: add03141@gmail.com. Sister site link: Kettle & Skillet
   (https://add03141-spec.github.io/kettle-and-skillet-reviews/).
-- No Google verification file yet. When GSC is set up for this site, add the file
-  Google provides for THIS property; never copy another site's verification file.
+- Google verification file `google112a2b768178bf14.html` is live (pushed 2026-12-27,
+  GSC ownership verified, sitemap submitted); never touch or remove it.
 - Canonical, OG tags, and JSON-LD (WebSite/Book/AboutPage) on every page; no fake ratings.
 
 ## ASIN replacement procedure (placeholder → live)
@@ -28,13 +28,15 @@ Buy buttons currently use placeholder ASINs:
 
 - `YOUR_ASIN_1` = Book 1, Anti-Inflammatory
 - `YOUR_ASIN_2` = Book 2, High-Protein
+- `YOUR_ASIN_3` = Book 3, Heart-Healthy
 
 When 張德明 provides the real 10-character ASINs (after KDP status shows Live):
 
 1. Replace every occurrence across the whole site:
    `grep -rl 'YOUR_ASIN_1' .` then substitute the real ASIN; same for `YOUR_ASIN_2`.
    Occurrences: `index.html` (1 each), `books/anti-inflammatory-air-fryer-cookbook.html`
-   (YOUR_ASIN_1 ×2), `books/high-protein-air-fryer-cookbook.html` (YOUR_ASIN_2 ×2).
+   (YOUR_ASIN_1 ×2), `books/high-protein-air-fryer-cookbook.html` (YOUR_ASIN_2 ×2),
+   `books/heart-healthy-air-fryer.html` (YOUR_ASIN_3 ×2).
 2. Verify: `grep -rn 'YOUR_ASIN' .` returns nothing; every Amazon link matches
    `https://www.amazon.com/dp/<ASIN>?tag=01zheming20-20` with the sponsored attributes.
 3. Push the full snapshot to `main` (snapshot-push procedure), record commit SHA in the
@@ -44,11 +46,12 @@ When 張德明 provides the real 10-character ASINs (after KDP status shows Live
 
 ## Site structure
 
-- `index.html` — author intro, series, both book cards, Kettle & Skillet cross-link
+- `index.html` — author intro, series, three book cards, Kettle & Skillet cross-link
 - `books/anti-inflammatory-air-fryer-cookbook.html` — Book 1 page
 - `books/high-protein-air-fryer-cookbook.html` — Book 2 page
+- `books/heart-healthy-air-fryer.html` — Book 3 page
 - `about.html`, `privacy.html`
-- `css/style.css`, `js/main.js`, `favicon.svg`, `robots.txt`, `sitemap.xml` (5 URLs)
+- `css/style.css`, `js/main.js`, `favicon.svg`, `robots.txt`, `sitemap.xml` (6 URLs)
 
 New book = new `books/*.html` page (copy an existing book page), card on `index.html`,
 nav/footer links, sitemap entry, JSON-LD Book schema. Keep counts in sync.

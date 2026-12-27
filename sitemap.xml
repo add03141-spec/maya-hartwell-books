@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://add03141-spec.github.io/maya-hartwell-books/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://add03141-spec.github.io/maya-hartwell-books/books/anti-inflammatory-air-fryer-cookbook.html</loc>
@@ -19,5 +19,9 @@
   <url>
     <loc>https://add03141-spec.github.io/maya-hartwell-books/privacy.html</loc>
     <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://add03141-spec.github.io/maya-hartwell-books/books/heart-healthy-air-fryer.html</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
 </urlset>
