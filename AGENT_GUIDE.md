@@ -22,27 +22,15 @@ Read this file fully before editing.
   GSC ownership verified, sitemap submitted); never touch or remove it.
 - Canonical, OG tags, and JSON-LD (WebSite/Book/AboutPage) on every page; no fake ratings.
 
-## ASIN replacement procedure (placeholder → live)
+## ASIN status
 
-Buy buttons currently use placeholder ASINs:
-
-- `YOUR_ASIN_1` = Book 1, Anti-Inflammatory
-- `YOUR_ASIN_2` = Book 2, High-Protein
-- `YOUR_ASIN_3` = Book 3, Heart-Healthy
-
-When 張德明 provides the real 10-character ASINs (after KDP status shows Live):
-
-1. Replace every occurrence across the whole site:
-   `grep -rl 'YOUR_ASIN_1' .` then substitute the real ASIN; same for `YOUR_ASIN_2`.
-   Occurrences: `index.html` (1 each), `books/anti-inflammatory-air-fryer-cookbook.html`
-   (YOUR_ASIN_1 ×2), `books/high-protein-air-fryer-cookbook.html` (YOUR_ASIN_2 ×2),
-   `books/heart-healthy-air-fryer.html` (YOUR_ASIN_3 ×2).
-2. Verify: `grep -rn 'YOUR_ASIN' .` returns nothing; every Amazon link matches
-   `https://www.amazon.com/dp/<ASIN>?tag=01zheming20-20` with the sponsored attributes.
-3. Push the full snapshot to `main` (snapshot-push procedure), record commit SHA in the
-   adjacent sync record, then spot-check the live pages return HTTP 200 with the new links.
-4. Update this section to record the live ASINs and date; remove placeholder wording
-   from README if present.
+- Book 1, Anti-Inflammatory: `B0HXZWSZGL` — Live on KDP 2026-12-28, links updated
+  (index.html ×1, book page ×2).
+- Book 2, High-Protein: `B0HXZRR8J3` — Live on KDP 2026-12-28, links updated
+  (index.html ×1, book page ×2).
+- Book 3, Heart-Healthy: placeholder `YOUR_ASIN_3` (index.html ×1, book page ×2) —
+  still In review on KDP as of 2026-12-28; replace every occurrence with the real
+  ASIN once Live, then verify no `YOUR_ASIN` remains site-wide.
 
 ## Site structure
 
