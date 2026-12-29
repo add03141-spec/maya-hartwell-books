@@ -4,6 +4,7 @@ Official author website for **Maya Hartwell** and **The 30-Minute Healthy Air Fr
 
 - Book 1: *The 30-Minute Anti-Inflammatory Air Fryer Cookbook* (65 recipes)
 - Book 2: *The 30-Minute High-Protein Air Fryer Cookbook* (75 recipes)
+- Book 3: *The 30-Minute Heart-Healthy Air Fryer Cookbook* (75 recipes)
 
 Live URL: https://add03141-spec.github.io/maya-hartwell-books/
 

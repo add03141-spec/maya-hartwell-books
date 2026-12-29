@@ -28,9 +28,8 @@ Read this file fully before editing.
   (index.html ×1, book page ×2).
 - Book 2, High-Protein: `B0HXZRR8J3` — Live on KDP 2026-12-28, links updated
   (index.html ×1, book page ×2).
-- Book 3, Heart-Healthy: placeholder `YOUR_ASIN_3` (index.html ×1, book page ×2) —
-  still In review on KDP as of 2026-12-28; replace every occurrence with the real
-  ASIN once Live, then verify no `YOUR_ASIN` remains site-wide.
+- Book 3, Heart-Healthy: `B0HY6CPG1J` — Live on KDP 2026-12-29, links updated
+  (index.html ×1, book page ×2).
 
 ## Site structure
 
@@ -47,7 +46,7 @@ nav/footer links, sitemap entry, JSON-LD Book schema. Keep counts in sync.
 ## Verification checklist
 
 - [ ] `<img` count = 0 site-wide
-- [ ] `$[0-9]` count = 0 (placeholder ASINs excepted until replaced)
+- [ ] `$[0-9]` count = 0
 - [ ] Disclosure sentence present on every page (top bar + footer = 2 per page;
       privacy page has it in body + top bar + footer = 3)
 - [ ] Every Amazon link carries tag + `target="_blank" rel="nofollow sponsored noopener"`
