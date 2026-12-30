@@ -38,14 +38,15 @@ Read this file fully before editing.
 - `books/high-protein-air-fryer-cookbook.html` — Book 2 page
 - `books/heart-healthy-air-fryer.html` — Book 3 page
 - `about.html`, `privacy.html`
-- `css/style.css`, `js/main.js`, `favicon.svg`, `robots.txt`, `sitemap.xml` (6 URLs)
+- `css/style.css`, `js/main.js`, `favicon.svg`, `robots.txt`, `sitemap.xml` (6 URLs),
+  `images/cover-*.svg` (designed book covers)
 
 New book = new `books/*.html` page (copy an existing book page), card on `index.html`,
 nav/footer links, sitemap entry, JSON-LD Book schema. Keep counts in sync.
 
 ## Verification checklist
 
-- [ ] `<img` count = 0 site-wide
+- [ ] Only in-site designed cover `<img>` tags; no external/Amazon images
 - [ ] `$[0-9]` count = 0
 - [ ] Disclosure sentence present on every page (top bar + footer = 2 per page;
       privacy page has it in body + top bar + footer = 3)

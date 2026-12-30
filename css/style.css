@@ -1,7 +1,7 @@
 :root{
   --bg:#faf6ee; --bg-subtle:#f1e9d8; --surface:#fffdf8;
-  --ink-primary:#22301f; --ink-secondary:#4c5a48; --ink-muted:#75806f;
-  --brand-primary:#1e4634; --brand-deep:#14301f; --gold:#c9a227; --accent:#d97706; --navy:#122036;
+  --ink-primary:#22301f; --ink-secondary:#4c5a48; --ink-muted:#5c6656;
+  --brand-primary:#1e4634; --brand-deep:#14301f; --gold:#8a6d00; --accent:#b45309; --navy:#122036;
   --border-light:#e2d8c3; --radius:14px;
   --font-display:"Playfair Display",Georgia,serif;
   --font-body:"Source Sans 3",system-ui,-apple-system,sans-serif;
@@ -30,7 +30,7 @@ a{color:var(--brand-primary)}
 .btn-primary,.btn-secondary,.btn-buy{display:inline-block;padding:12px 26px;border-radius:999px;text-decoration:none;font-weight:700}
 .btn-primary{background:var(--brand-primary);color:#fff}
 .btn-secondary{border:2px solid var(--brand-primary);color:var(--brand-primary);background:transparent}
-.btn-buy{background:var(--accent);color:#fff}
+.btn-buy{background:var(--accent);color:#fff;padding:14px 30px;font-size:1.05rem;box-shadow:0 6px 16px rgba(180,83,9,.35)}
 .btn-buy:hover,.btn-primary:hover{filter:brightness(1.08)}
 .section{padding:44px 0}
 .section h2{font-family:var(--font-display);font-size:2rem;margin-bottom:14px}
@@ -44,20 +44,13 @@ a{color:var(--brand-primary)}
 .price-tier{font-weight:700;color:var(--brand-primary)}
 .ku-note{font-size:.92rem;color:var(--ink-muted)}
 .card-actions{margin-top:auto;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
-/* CSS book covers (no image files) */
-.book-cover{aspect-ratio:5/8;max-width:250px;width:100%;margin:0 auto;border-radius:4px 10px 10px 4px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;padding:26px 18px;box-shadow:0 14px 30px rgba(20,48,31,.25),inset 6px 0 12px rgba(0,0,0,.25)}
-.cover-green{background:linear-gradient(160deg,#1e5631,#0f2e1a);color:#f3ead2;border:1px solid #c9a227}
-.cover-navy{background:linear-gradient(160deg,#1b2f4d,#0d1828);color:#f5f0e1;border:1px solid #e8913a}
-.cover-burgundy{background:linear-gradient(160deg,#7f1d1d,#450a0a);color:#f7ead2;border:1px solid #d4a017}
-.cover-series{font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;opacity:.85}
-.cover-kicker{font-size:.78rem;letter-spacing:.3em;text-transform:uppercase;margin-top:16px}
-.cover-title{font-family:var(--font-display);font-weight:800;font-size:1.55rem;line-height:1.25;text-transform:uppercase;margin-top:8px}
-.cover-green .cover-title .hl{color:#e6c65c}
-.cover-navy .cover-title .hl{color:#f0a04b}
-.cover-burgundy .cover-title .hl{color:#e6c65c}
-.cover-sub{font-size:.82rem;line-height:1.5;margin-top:14px;opacity:.92}
-.cover-rule{width:64px;height:2px;background:currentColor;opacity:.6;margin:16px auto 0}
-.cover-author{font-family:var(--font-display);letter-spacing:.24em;text-transform:uppercase;font-size:.85rem}
+/* Designed in-site SVG book covers (no external/Amazon images) */
+.book-cover-img{display:block;width:100%;max-width:250px;height:auto;aspect-ratio:2/3;object-fit:cover;margin:0 auto;border-radius:4px 10px 10px 4px;box-shadow:0 14px 30px rgba(20,48,31,.3)}
+.book-hero .book-cover-img{max-width:300px}
+.book-specs{font-size:.92rem;font-weight:600;color:var(--brand-primary);background:var(--bg-subtle);border-radius:8px;padding:8px 12px}
+.btn-learn{font-weight:600;color:var(--ink-secondary);text-decoration:underline;text-underline-offset:3px;padding:8px 4px}
+.btn-learn:hover{color:var(--brand-primary)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
 .book-hero{display:grid;grid-template-columns:300px 1fr;gap:44px;align-items:start;padding:52px 0}
 .book-hero h1{font-family:var(--font-display);font-size:2.4rem;line-height:1.2;margin:10px 0}
 .book-hero .subtitle{font-size:1.15rem;color:var(--ink-secondary)}

@@ -8,8 +8,8 @@ Official author website for **Maya Hartwell** and **The 30-Minute Healthy Air Fr
 
 Live URL: https://add03141-spec.github.io/maya-hartwell-books/
 
-Zero-build static site: plain HTML5/CSS3/vanilla JS, relative paths, no `<img>` tags
-(book covers are recreated in CSS), no hard-coded dollar amounts (price tiers only:
+Zero-build static site: plain HTML5/CSS3/vanilla JS, relative paths, book covers are our own
+designed in-site SVGs (`images/cover-*.svg`; no Amazon/external images), no hard-coded dollar amounts (price tiers only:
 `$ Budget` / `$$ Mid-Range` / `$$$ Premium`).
 
 Buy buttons are Amazon affiliate links (tag `01zheming20-20`,
