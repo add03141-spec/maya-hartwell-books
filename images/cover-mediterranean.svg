@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="900" viewBox="0 0 600 900" role="img" aria-label="Book cover design">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14586b"/><stop offset="1" stop-color="#082f3d"/></linearGradient></defs>
+<rect width="600" height="900" fill="url(#bg)"/>
+<rect x="0" y="0" width="26" height="900" fill="#000" opacity=".28"/>
+<rect x="26" y="0" width="3" height="900" fill="#e9c46a" opacity=".55"/>
+<circle cx="520" cy="90" r="150" fill="#fff" opacity=".05"/><circle cx="60" cy="800" r="170" fill="#fff" opacity=".05"/>
+<rect x="48" y="40" width="504" height="820" fill="none" stroke="#e9c46a" stroke-width="2" opacity=".75"/>
+<text x="300" y="92" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="19" letter-spacing="4" fill="#f5f0e1" opacity=".9">THE 30-MINUTE HEALTHY</text>
+<text x="300" y="120" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="19" letter-spacing="6" fill="#e9c46a">AIR FRYER SERIES</text>
+<text x="300" y="178" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="30" letter-spacing="8" fill="#f5f0e1">THE 30-MINUTE</text>
+<text x="300" y="240" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="bold" font-size="47" letter-spacing="1" fill="#f5f0e1">MEDITERRANEAN</text>
+<text x="300" y="302" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="bold" font-size="52" letter-spacing="2" fill="#f5f0e1">AIR FRYER</text>
+<text x="300" y="356" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="bold" font-size="44" letter-spacing="10" fill="#e9c46a">COOKBOOK</text>
+<circle cx="300" cy="448" r="104" fill="#fff" opacity=".07"/>
+<g transform="translate(0,10)">
+<ellipse cx="300" cy="512" rx="104" ry="16" fill="#000" opacity=".25"/>
+<circle cx="268" cy="448" r="62" fill="#f4d35e"/>
+<circle cx="268" cy="448" r="48" fill="#f9e79f"/>
+<path d="M268 400v96M220 448h96M234 414l68 68M302 414l-68 68" stroke="#e9c46a" stroke-width="5"/>
+<path d="M336 392 q58 -34 92 6 q-40 40 -92 -6Z" fill="#6a994e"/>
+<path d="M340 396 q44 -8 82 2" stroke="#386641" stroke-width="5" fill="none"/>
+<circle cx="352" cy="478" r="22" fill="#386641"/><circle cx="398" cy="492" r="18" fill="#6a994e"/>
+</g>
+<text x="300" y="588" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="24" fill="#f5f0e1">75 Olive Oil, Lemon &amp; Herb Recipes</text>
+<text x="300" y="626" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="24" fill="#f5f0e1">with Everyday Ingredients</text>
+<rect x="96" y="662" width="408" height="46" rx="23" fill="#e9c46a"/>
+<text x="300" y="692" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="17" letter-spacing="1" fill="#241a05">75 RECIPES  &#183;  14-DAY MEAL PLAN</text>
+<line x1="210" y1="758" x2="390" y2="758" stroke="#e9c46a" stroke-width="2"/>
+<text x="300" y="808" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="34" letter-spacing="6" fill="#f5f0e1">MAYA HARTWELL</text>
+</svg>
